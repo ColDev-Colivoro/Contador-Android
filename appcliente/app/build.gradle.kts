@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.app_cliente"
+    namespace = "com.counterapp.client"
     compileSdk {
         version = release(36)
     }

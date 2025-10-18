@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.app_cliente">
+    package="com.counterapp.client">
 
     <uses-permission android:name="android.permission.INTERNET" />
 

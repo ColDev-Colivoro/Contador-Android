@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.app_dashboard"
+    namespace = "com.counterapp.dashboard"
     compileSdk {
         version = release(36)
     }
